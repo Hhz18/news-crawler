@@ -1,0 +1,9 @@
+package com.example.crawler.core;
+
+import java.time.LocalDate;
+import java.util.List;
+
+public interface NewsCrawler {
+    List<NewsItem>fetchNewsByDate(LocalDate date);
+    String getProvinceName();
+}
